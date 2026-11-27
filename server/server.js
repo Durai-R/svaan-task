@@ -20,7 +20,7 @@ const server = http.createServer(app);
 
 app.use(
   cors({
-    origin: process.env.CLIENT_URL
+    origin: [process.env.CLIENT_URL,"https://svaan-task.onrender.com"]
   })
 );
 
@@ -30,7 +30,7 @@ app.use("/uploads", express.static(path.join(__dirname, "uploads")));
 
 const io = new Server(server, {
   cors: {
-    origin: process.env.CLIENT_URL,
+    origin: [process.env.CLIENT_URL,"https://svaan-task.onrender.com"],
     methods: ["GET", "POST"]
   }
 });
