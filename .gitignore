@@ -1,0 +1,17 @@
+
+node_modules/
+
+.env
+.env.*
+
+frontend/dist/
+frontend/build/
+
+uploads/
+
+logs/
+*.log
+npm-debug.log*
+
+.cache/
+.vite/
